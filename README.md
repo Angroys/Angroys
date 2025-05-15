@@ -3,21 +3,10 @@
 <h3 align="center">A passionate, cool, and happy programmer. One of the best programmers(in the future), the future does not exist, but lets forget that while reading this paragraph.</h3>
 
 
-- 🔭 I’m currently working on **Mobiele development and PyProjects**
+- 🔭 I’m currently working on **Machine Learning Projects*
 
-- 🌱 I’m currently learning **C, Python, Git, JS, HTML.**
+- 🐱‍💻Intermediate level Programming Languages **Python**
 
-- 🐱‍💻Intermediate level Programming Languages **Python and Java**
-
-- 🧑‍💻 Begginer level Programming Languages or have tried once  **C, C++, Kotlin, SQL and HTML** 
-
-- 👯 I’m looking to collaborate on **a better world.**
-
-- 🤝 I’m looking for help with **IDK**
-
-- 📫 How to reach me **angroysbussines@gmail.com **(its an email that I created years ago and still haven't find anything to do with it)****
-
-- ⚡ Fun fact **I am smart, maybe and I like reading a lot, seriously like a lot**
 
 
 
